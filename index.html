@@ -77,6 +77,10 @@ input[type=range]{width:100%;accent-color:#d2a354}
 .top nav .nb{flex:0 0 auto;white-space:nowrap}
 .bp:disabled{opacity:.45;cursor:default}
 @media(max-width:700px){.top nav{flex:1 1 100%;order:3}}
+@keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes zfloat{0%{opacity:0;transform:translate(0,8px)}30%{opacity:1}100%{opacity:0;transform:translate(16px,-26px)}}
+.breathe{animation:breathe 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center bottom}
+.zz{animation:zfloat 2.6s ease-in infinite;opacity:0}
 /* monster */
 .mon{transform-box:fill-box}
 @keyframes creep{0%{transform:translate(70px,10px);opacity:1}30%{transform:translate(20px,0)}33%{transform:translate(23px,-4px)}36%{transform:translate(18px,2px)}62%{transform:translate(-16px,-6px)}65%{transform:translate(-12px,0)}74%{transform:translate(30px,8px);opacity:1}80%{transform:translate(62px,12px);opacity:0}92%{transform:translate(70px,10px);opacity:0}100%{transform:translate(70px,10px);opacity:1}}
@@ -231,7 +235,7 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 </section>
 
 <section class="scr" id="s1">
-<span class="tag">תחנה 1 מתוך 6 • תצפית והשערה</span>
+<span class="tag">תחנה 1 מתוך 7 • תצפית והשערה</span>
 <h2>מה קרה לשעווה אחרי שהתקררה והתמצקה?</h2>
 <div class="nar"><b class="l">תיעוד התצפית</b>יצקנו שעוות פרפין נוזלית (בדוגמה שלנו 120.0 גרם) לכלי זכוכית שקוף. אחרי כמה שעות, כשהיא התקררה והתמצקה, נוצר שקע במרכז ונדמה שחלק מהשעווה חסר.</div>
 <div class="steps" id="st1"></div>
@@ -243,7 +247,7 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 </section>
 
 <section class="scr" id="s2">
-<span class="tag">תחנה 2 מתוך 6 • חקירת החשודה</span>
+<span class="tag">תחנה 2 מתוך 7 • חקירת החשודה</span>
 <h2>החשודה</h2>
 <div class="nar"><b class="l">דיווח מהזירה</b>יש לנו חשודה! נראית זוחלת לעבר הכלי, עם שעווה על הפה. אפשר להאיר עליה בפנס, אבל לפני שמאשימים נבחן את הראיות.</div>
 <div class="scene" id="scn2"><div class="ov" id="flash"></div><div class="ov" id="spot"></div><svg viewBox="0 0 720 325" id="sc2" role="img" aria-label="המפלצת החשודה זוחלת לעבר כלי הזכוכית ומושיטה טופר"></svg></div>
@@ -254,7 +258,7 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 </section>
 
 <section class="scr" id="s3">
-<span class="tag">תחנה 3 מתוך 6 • דגם החלקיקים</span>
+<span class="tag">תחנה 3 מתוך 7 • דגם החלקיקים</span>
 <h2>שעווה במצב נוזלי</h2>
 <div class="nar"><b class="l">מה רואים בדגם?</b>בנוזל החלקיקים קרובים זה לזה, עם מעט רווחים, אבל אינם מסודרים במבנה קבוע. הם מחליקים זה על גבי זה ומחליפים מקומות, והקבוצה נשארת צפופה בתחתית הכלי. שימו לב איך הם מחליפים מקומות.</div>
 <span class="warn">דגם המחשה בלבד: מספר החלקיקים קטן בהרבה מהמציאות, וגם גובה השעווה בדגם הוא להמחשה</span>
@@ -267,7 +271,7 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 </section>
 
 <section class="scr" id="s4">
-<span class="tag">תחנה 4 מתוך 6 • מוצק</span>
+<span class="tag">תחנה 4 מתוך 7 • מוצק</span>
 <h2>מה קורה כשהשעווה מתקררת?</h2>
 <div class="nar"><b class="l">שעווה מוצקה</b>אחרי שהשעווה התקררה והתמצקה, אותם חלקיקים בדיוק קרובים יותר זה לזה, מסודרים במבנה צפוף ומאורגן, ורוטטים סביב מקומם.</div>
 <span class="warn">דגם המחשה בלבד: ירידת הגובה מוצגת בצורה בולטת כדי שאפשר יהיה לראות אותה. בנר אמיתי היא קטנה יותר.</span>
@@ -280,7 +284,7 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 </section>
 
 <section class="scr" id="s5">
-<span class="tag">תחנה 5 מתוך 6 • מדידת מסה</span>
+<span class="tag">תחנה 5 מתוך 7 • מדידת מסה</span>
 <h2>מודדים את המסה במאזניים</h2>
 <div class="card"><h3>⚖ בודקים את המסה באמצעות מאזניים דיגיטליים</h3>
 <p class="nar" style="margin:6px 0">יש לנו כלי אחד. נמדוד את המסה שלו מיד אחרי ההתכה, כשהשעווה נוזלית, ואחר כך את אותו כלי בדיוק אחרי שהשעווה התקררה והתמצקה.</p>
@@ -294,15 +298,27 @@ canvas{background:linear-gradient(180deg,#18394d,#102b3e);border:2px solid #4268
 
 
 <section class="scr" id="s6">
-<span class="tag">תחנה 6 מתוך 6 • סיכום ופתרון התעלומה</span>
+<span class="tag">תחנה 6 מתוך 7 • סיכום ופתרון התעלומה</span>
 <h2>סיכום: פותרים את התעלומה</h2>
 <div class="card" style="margin-top:0"><h3>איזה הסבר מדויק ביותר?</h3><div class="opts" id="o5"></div><div class="fb" id="f5" aria-live="polite"></div></div>
 <div class="scene" style="margin-top:14px"><svg viewBox="0 0 720 320" id="sc5" role="img" aria-label="החשודה מופתעת, קורצת ובורחת"></svg></div>
 <div class="row"><button class="bs" onclick="ending()">🎬 הפעלה חוזרת</button><button class="bs" onclick="confetti()">🎉 חגיגה</button></div>
 <div class="end"><b>התעלומה נפתרה: לא מפלצת, אלא התקררות והתמצקות!</b>השעווה נשארה אותו חומר והמסה נשמרה. כשהיא מתקררת ומתמצקת, החלקיקים מתקרבים ומסתדרים, הנפח קטן ופני השעווה יורדים, ולכן נוצר שקע. החלקיקים עצמם לא משנים גודל. הנפח קטן – המסה נשארת קבועה.</div>
-<p class="note" style="text-align:center;margin-top:10px;font-size:1rem">💡 גם לשקע שנוצר במרכז הנר יש הסבר מדעי, אבל לא נעסוק בו הפעם.</p>
 <div class="credit">עריכה: מילכה ברקו גרש</div>
-<div class="foot"><button class="bs" onclick="go(5)">חזרה</button><button class="bp" onclick="go(0)">חקירה מחדש</button></div>
+<div class="foot"><button class="bs" onclick="go(5)">חזרה</button><button class="bp" onclick="go(7)">ומה עם השקע? ←</button></div>
+</section>
+<section class="scr" id="s7" aria-labelledby="t7">
+<span class="tag">תחנה 7 מתוך 7 • ומה עם השקע?</span>
+<h2 id="t7">ומה עם השקע?</h2>
+<div class="scene"><svg id="sc7" viewBox="0 0 720 320" role="img" aria-label="מפלצת הנרות נכנסת אל השקע שבשעווה, מתיישבת בו ונחה"></svg></div>
+<div class="row"><button class="bs" onclick="seat()">🎬 הפעלה חוזרת</button></div>
+<div class="card">
+<p>כשהשעווה מתקררת, החלקיקים שלה מתקרבים ומסתדרים באריזה צפופה יותר, והנפח שלה קטן. החלקיקים עצמם לא משתנים בגודלם, ואף אחד מהם לא נעלם.</p>
+<p style="margin-top:10px">אז למה דווקא במרכז? כי הקירור הדרגתי. השעווה שליד הדפנות ובחלק העליון מתקררת קודם, והחלק המרכזי מתקרר אחר כך. כשהנפח קטן והקירור לא אחיד, פני השעווה במרכז יורדים ונוצר שקע.</p>
+<p class="note" style="margin-top:10px"><b>לסקרנים:</b> בדגם ציירנו את החלקיקים ככדורים, אבל במציאות הם שרשראות ארוכות שמסתדרות זו לצד זו כשהשעווה מתמצקת. ובנרות אמיתיים צורת השקע משתנה לפי הכלי, קצב הקירור והרכב השעווה.</p>
+</div>
+<div class="nar"><b class="l">מפלצת הנרות מוסרת</b>מי שמתעניין/ת בנושא השקע, באופן מדויק ומפורט יותר, מוזמן/ת להמשיך ללמוד ולחקור. ומבחינתי? אני בטוחה שהשקע נוצר כדי שיהיה לי מקום נוח לשבת. 😴</div>
+<div class="foot"><button class="bs" onclick="go(6)">חזרה</button><button class="bp" onclick="go(0)">חקירה מחדש</button></div>
 </section>
 </main>
 
@@ -316,9 +332,9 @@ function tone(f,d=.15,v=.12,delay=0,e=null){if(!snd)return;try{AC=AC||new(window
 function toggleSnd(){snd=!snd;$('#snd').textContent=snd?'🔊 צליל פעיל':'🔇 צליל כבוי';if(snd)tone(440)}
 const eerie=()=>{tone(155,.45,.15,0,115);tone(146,.45,.12,.2,108)};
 /* ---------- nav ---------- */
-['פתיחה','1. מה קרה?','2. החשודה','3. נוזל','4. מוצק','5. מאזניים','6. סיכום'].forEach((n,i)=>{const b=document.createElement('button');b.className='nb';b.textContent=n;b.onclick=()=>go(i);$('#nav').appendChild(b)});
+['פתיחה','1. מה קרה?','2. החשודה','3. נוזל','4. מוצק','5. מאזניים','6. סיכום','7. ומה עם השקע?'].forEach((n,i)=>{const b=document.createElement('button');b.className='nb';b.textContent=n;b.onclick=()=>go(i);$('#nav').appendChild(b)});
 function go(i){cur=i;if(i!==0){sq.forEach(clearTimeout);$('#xm').className=''}document.querySelectorAll('.scr').forEach((e,k)=>e.classList.toggle('on',k===i));[...$('#nav').children].forEach((b,k)=>{b.classList.toggle('on',k===i);k===i?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current')});const nb=$('#nav').children[i];if(nb&&nb.scrollIntoView)nb.scrollIntoView({inline:'center',block:'nearest'});
- if(i===1){A1.reset();A1.play()}else A1.pause();if(i===2)eerie();if(i===5)balReset();if(i===6)ending();else tm5.forEach(clearTimeout);scrollTo({top:0})}
+ if(i===1){A1.reset();A1.play()}else A1.pause();if(i===2)eerie();if(i===5)balReset();if(i===6)ending();else tm5.forEach(clearTimeout);if(i===7)seat();else tm7.forEach(clearTimeout);scrollTo({top:0})}
 function choices(id,fid,list,cb){const box=$(id),fb=$(fid);list.forEach(o=>{const b=document.createElement('button');b.className='o';b.textContent=o[0];b.onclick=()=>{box.querySelectorAll('.o').forEach(x=>x.classList.remove('on'));b.classList.add('on');fb.textContent=o[1];fb.classList.add('on');tone(o[2]?660:480,.13);if(o[2]&&cb)cb()};box.appendChild(b)})}
 /* ---------- monster ---------- */
 function monster(mode,cls,tf){const s=mode==='sus';
@@ -411,6 +427,20 @@ function ending(){tm5.forEach(clearTimeout);tm5=[];const g=$('#m5'),q=s=>g.query
  tm5.push(setTimeout(()=>{[520,620,740,880,1050].forEach((f,i)=>tone(f,.08,.12,i*.06));g.style.transition='transform .85s cubic-bezier(.55,0,1,.45)';g.style.transform='translate(900px,185px) scale(1.1)'},3100))}
 choices('#o5','#f5',[['המפלצת אכלה חלק מהשעווה ולכן המסה קטנה','המאזניים הראו שהמסה נשארה זהה, כלומר לא נאכל ולא נעלם דבר.'],['השעווה התקררה והתמצקה, החלקיקים התקרבו והסתדרו, הנפח קטן ונוצר שקע, והמסה נשארה קבועה','מסקנה מדעית מדויקת! כל החלקיקים נשארו, אבל הם תופסים פחות מקום.',1]],confetti);
 
+
+/* ---------- station 7: and what about the dent? ---------- */
+$('#sc7').innerHTML=`<ellipse cx="280" cy="292" rx="190" ry="14" fill="rgba(8,11,22,.45)"/><rect x="150" y="150" width="260" height="135" rx="12" fill="rgba(186,230,253,.12)" stroke="rgba(186,230,253,.7)" stroke-width="2.4"/><path d="M155 280V172H215Q280 228 345 172H405V280Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><g id="m7"></g><g id="zz7" style="display:none"><text class="zz" x="318" y="120" font-size="34" fill="#e6cf94" font-weight="bold">Z</text><text class="zz" x="344" y="92" font-size="28" fill="#e6cf94" font-weight="bold" style="animation-delay:.8s">z</text><text class="zz" x="366" y="68" font-size="22" fill="#e6cf94" font-weight="bold" style="animation-delay:1.6s">z</text></g>`;
+$('#m7').innerHTML=monster('inno','','translate(0,0)');
+let tm7=[];
+function seat(){tm7.forEach(clearTimeout);tm7=[];const g=$('#m7'),q=s=>g.querySelector(s);
+ g.style.transition='none';g.style.transform='translate(660px,190px) scale(.85)';g.firstChild.firstChild.setAttribute('class','');
+ q('.eye').style.display='';q('.ew').style.display='none';q('.m1').style.display='';q('.m2').style.display='none';const dr=q('path[d^="M52"]');if(dr)dr.style.display='';
+ const old=q('.sl7');if(old)old.remove();$('#zz7').style.display='none';
+ tm7.push(setTimeout(()=>{g.style.transition='transform 2s ease-in-out';g.style.transform='translate(360px,168px) scale(.85)'},300));
+ tm7.push(setTimeout(()=>{g.style.transition='transform .7s cubic-bezier(.3,1.4,.5,1)';g.style.transform='translate(280px,156px) scale(.78)';tone(392,.12,.12);tone(330,.18,.12,.1)},2500));
+ tm7.push(setTimeout(()=>{q('.eye').style.display='none';q('.m1').style.display='none';q('.m2').style.display='';if(dr)dr.style.display='none';
+  q('.ew').insertAdjacentHTML('afterend','<g class="sl7"><path d="M-30-42Q-20-35-10-42M10-42Q20-35 30-42" fill="none" stroke="#fef08a" stroke-width="3.6" stroke-linecap="round"/></g>');
+  g.firstChild.firstChild.setAttribute('class','breathe');$('#zz7').style.display='';tone(262,.35,.08,0,220)},3400))}
 
 /* ---------- confetti ---------- */
 function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const c=$('#cf'),x=c.getContext('2d'),dp=Math.min(devicePixelRatio||1,2),W=innerWidth,H=innerHeight;c.width=W*dp;c.height=H*dp;c.style.display='block';x.setTransform(dp,0,0,dp,0,0);
